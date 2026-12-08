@@ -15,3 +15,4 @@ jobs:
           curl -fsS --max-time 30 https://netora.orkestr.run:443
           curl -fsS --max-time 30 https://netora-drxg.onrender.com:443
           curl -fsS --max-time 30 https://netora.prod.page:443
+          curl -fsS --max-time 30 https://netora-de.vercel.app
