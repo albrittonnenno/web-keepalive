@@ -1,0 +1,17 @@
+
+name: Web Keep Alive
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping websites
+        run: |
+          curl -fsS --max-time 30 https://netora.orkestr.run:443
+          curl -fsS --max-time 30 https://netora-drxg.onrender.com:443
+          curl -fsS --max-time 30 https://netora.prod.page:443
